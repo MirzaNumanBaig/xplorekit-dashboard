@@ -1,7 +1,17 @@
 {
   "section": "extensions",
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "items": [
+    {
+      "id": "stashdock-9f22c4",
+      "title": "StashDock",
+      "summary": "A local, visual library for collecting links, files and prompt or rule notes so they can be reused in AI conversations. The Chrome extension saves the current page's link, readable content and cover image, and lets you review and edit the capture before saving.",
+      "url": "https://github.com/StashDock/StashDock",
+      "first_seen": "2026-12-02",
+      "last_checked": "2026-12-02",
+      "status": "active",
+      "quality_score": 86
+    },
     {
       "id": "text-aid-too-12f67d",
       "title": "Text-Aid-Too",

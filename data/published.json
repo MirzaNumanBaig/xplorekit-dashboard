@@ -142,5 +142,11 @@
     "published_at": "2026-11-26",
     "pr": 96,
     "withdrawn_at": null
+  },
+  "stashdock-9f22c4": {
+    "section": "extensions",
+    "published_at": "2026-12-02",
+    "pr": 103,
+    "withdrawn_at": null
   }
 }

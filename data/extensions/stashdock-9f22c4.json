@@ -1,0 +1,41 @@
+{
+  "source_url": "https://github.com/StashDock/StashDock",
+  "source_urls": [
+    "https://github.com/StashDock/StashDock",
+    "https://chromewebstore.google.com/detail/bbglcpbhnobjhgccjinejnnlcefelkee"
+  ],
+  "name": "StashDock",
+  "summary": "A local, visual library for collecting links, files and prompt or rule notes so they can be reused in AI conversations. The Chrome extension saves the current page's link, readable content and cover image, and lets you review and edit the capture before saving.",
+  "audience": "People who regularly reuse web pages, files and prompts as context in AI chats and want them kept in one place on their own computer.",
+  "pros": [
+    "Captures a page's link, available readable content and cover from the browser, with a review-and-edit step before saving",
+    "Library offers grid or list view, search, favorites, tags and sorting by date or usage",
+    "Bookmarks can be imported from Chrome, Edge, Firefox and Safari without needing the extension",
+    "Saved references can be brought into ChatGPT and DeepSeek Harness through companion plugins"
+  ],
+  "cons": [
+    "Built to feed context into third-party AI services such as ChatGPT and DeepSeek",
+    "Capture covers only the readable content available on a page, not necessarily everything shown",
+    "The extension is one part of a larger product that also includes a desktop app and separate plugins"
+  ],
+  "pricing": "unknown",
+  "pricing_note": "",
+  "ai_related": true,
+  "store_url": "https://chromewebstore.google.com/detail/bbglcpbhnobjhgccjinejnnlcefelkee",
+  "extension_last_updated": "unknown",
+  "alternatives": [],
+  "section": "extensions",
+  "first_seen": "2026-12-02",
+  "last_checked": "2026-12-02",
+  "status": "active",
+  "quality_score": 86,
+  "verified": [
+    "schema",
+    "not_duplicate",
+    "store_link_live",
+    "link_live",
+    "no_verbatim_copy",
+    "fact_check:llm"
+  ],
+  "id": "stashdock-9f22c4"
+}
